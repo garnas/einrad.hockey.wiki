@@ -6,7 +6,7 @@ Dies ist der Code der Webseite [einrad.hockey](https://einrad.hockey) der Deutsc
 
 Du hast Lust mitzuwirken? Melde dich bei technik@einrad.hockey!
 
-## Dokumente:
+## Dokumente
 
 [Allgemeine Dokumentation](http://einrad.hockey/dokumente/dokumetation/allgemeine_dokumentation.pdf)
 
