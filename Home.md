@@ -1,3 +1,5 @@
+![Logo der Einradhockeyliga](https://einrad.hockey/bilder/logo_lang_small.png)
+
 # einrad.hockey-Webseite
 
 Dies ist der Code der Webseite [einrad.hockey](https://einrad.hockey) der Deutschen Einradhockeyliga.
