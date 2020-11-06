@@ -15,7 +15,7 @@ Du hast Lust mitzuwirken? Melde dich bei technik@einrad.hockey!
 [Baustellen und Projekte](http://einrad.hockey/dokumente/dokumetation/baustellen_und_projekte.pdf)
 
 ## Schleifenliste
-PHP-Lastig
+
 * Spielpläne für 8er Turniere
 
 * Turnier mit 8-Plätzen aber weniger angemeldeten Teams -> Fehler bei der dynamischen jgj-Spielplanerstellung
