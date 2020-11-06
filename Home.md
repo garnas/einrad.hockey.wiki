@@ -13,3 +13,24 @@ Du hast Lust mitzuwirken? Melde dich bei technik@einrad.hockey!
 [Entwicklungsumgebung erstellen](http://einrad.hockey/dokumente/dokumetation/entwicklungsumgebung_erstellen.pdf)
 
 [Baustellen und Projekte](http://einrad.hockey/dokumente/dokumetation/baustellen_und_projekte.pdf)
+
+## Schleifenliste
+PHP-Lastig
+* Spielpläne für 8er Turniere
+
+* Turnier mit 8-Plätzen aber weniger angemeldeten Teams -> Fehler bei der dynamischen jgj-Spielplanerstellung
+
+* Sonderfälle für Turniere korrekt auf der Ergebnisseite des Turniers anzeigen lassen. Konkretes Beispiel: Teams reisen ab, bevor es zum Penaltyschießen kam. Zurzeit ist es möglich entweder Spielpläne/Ergebnisse in die Datenbank einzutragen, oder manuell ein PDF oder XLSX als Spielplan/Ergebnisdatei hochzuladen.
+
+* (Vorschlag) Spielpläne nur erstellen, wenn er im Ligacenter oder per Cronjob erstellt wird. Zurzeit wird er beim ersten Aufrufen des dynamischen Links erstellt – dies kann zur Erstellung ungewünschter Spielpläne in der Datenbank führen.
+
+* Spielzeiten und Puffer könnte für jedes Turnier einzeln erstellt werden (Philipp).
+
+* Weiterführende Shortcut-Links für dynamische Turnierseiten sollten einheitlich und automatisch erstellt werden und am besten als Funktion der Form-Klasse in die Templates eingefügt werden. Zurzeit sind diese jeweils einzeln im Layoutteil der public-Dateien eingetippt.
+
+* Eine Methode zum „Übersetzen“ der Datenbankbegriffe von Turnieren in Sprache (z. B. „melde“ in Meldephase.) Zurzeit wird dies „manuell“ im Logikteil gemacht.
+Nicht PHP-Lastig
+
+* Html-Datalistelemente für den Teamlogin funktionieren nicht auf den neuen Firefox-Mobil-Browser. Dies gilt allerdings für alle Datalistelemente im Internet in manchen mobilen Firefox-Browser
+
+* Verbesserung des SEO-Ratings von einrad.hockey (Aktuell Platz 2 (6.11.20) für einradhockey)
