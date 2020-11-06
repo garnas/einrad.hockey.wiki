@@ -14,7 +14,7 @@ Du hast Lust mitzuwirken? Melde dich bei technik@einrad.hockey!
 
 [Baustellen und Projekte](http://einrad.hockey/dokumente/dokumetation/baustellen_und_projekte.pdf)
 
-## Wunschlite
+## Wunschliste
 ### Rundschreiben Archiv erstellen
 Sammlung der Rundschreiben an die Liga auf einer Seite
 ### Erstellung eines neuen Archives
