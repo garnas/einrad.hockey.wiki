@@ -14,6 +14,27 @@ Du hast Lust mitzuwirken? Melde dich bei technik@einrad.hockey!
 
 [Baustellen und Projekte](http://einrad.hockey/dokumente/dokumetation/baustellen_und_projekte.pdf)
 
+## Wunschlite
+### Rundschreiben Archiv erstellen
+Sammlung der Rundschreiben an die Liga auf einer Seite
+### Erstellung eines neuen Archives
+Für das neue Archiv sollte eine eigene Archivdatenbank erstellt werden.
+### Statistikseite für die Teams
+Die Tore der Teams werden jetzt in der Datenbank erfasst. Hierfür könnte man eine Statistikseite erstellen, welche im Teamcenter aufrufbar ist. (Gesamttorverhältnis, Spiel mit den meisten Toren, Team gegen welches man die meisten Tore pro Spiel gefangen hat, Prozent gewonnener Spiele, etc)
+### Öffentliche Teamseite
+Eine Seite wo Teams etwas über sich schreiben können und Bilder hochladen können.
+### Banner für „Live-Turnierergebnisse“ auf der Startseite
+Wenn ein Ausrichter gerade Live-Ergebnisse eines Turnieres einträgt, sollte 
+### Unterstützung der Schiedsrichterausbildung
+Verwaltung von Schiedsrichterausbildung (Ausbilder via Kontaktformular anschreiben, eintragen von Ausbildungen, besseres Bewerben der Schiedsrichterausbildung auf der Webseite, Schiedsrichtertest digitalisieren?)
+### Verbesserung der Useability von einrad.hockey
+Die ersten Erfahrungen mit der Webseite nutzen, um diese weiter zu verbessern. (Menüführung, Einradhockey
+### Neues Logo? Weihnachtsskin/Saisonpausenskin für die Webseite?
+### Design-Overhaul?
+### Seite mit Einradhockeytipps
+### Direkter Kalendereintrag eines Turniers
+### Telegram/WhatsApp Schnittstelle?
+
 ## Schleifenliste
 
 * Spielpläne für 8er Turniere
