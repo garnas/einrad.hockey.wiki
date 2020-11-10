@@ -6,11 +6,6 @@ Dies ist der Code der Webseite [einrad.hockey](https://einrad.hockey) der Deutsc
 
 Du hast Lust mitzuwirken? Melde dich bei technik@einrad.hockey!
 
-## xml-Schnittstelle:
-* [https://www.einrad.hockey/xml/turnierliste.php](https://www.einrad.hockey/xml/turnierliste.php)
-* [https://www.einrad.hockey/xml/turnierliste.php](https://www.einrad.hockey/xml/turnieranmeldungen.php)
-* [https://www.einrad.hockey/xml/turnierliste.php](https://www.einrad.hockey/xml/rangtabelle.php)
-
 ## Dokumente
 
 [Allgemeine Dokumentation](http://einrad.hockey/dokumente/dokumetation/allgemeine_dokumentation.pdf)
@@ -18,6 +13,14 @@ Du hast Lust mitzuwirken? Melde dich bei technik@einrad.hockey!
 [Entwicklungsumgebung erstellen](http://einrad.hockey/dokumente/dokumetation/entwicklungsumgebung_erstellen.pdf)
 
 [Baustellen und Projekte](http://einrad.hockey/dokumente/dokumetation/baustellen_und_projekte.pdf)
+
+## xml-Schnittstelle:
+
+* [https://www.einrad.hockey/xml/turnierliste.php](https://www.einrad.hockey/xml/turnierliste.php)
+* [https://www.einrad.hockey/xml/turnierliste.php](https://www.einrad.hockey/xml/turnieranmeldungen.php)
+* [https://www.einrad.hockey/xml/turnierliste.php](https://www.einrad.hockey/xml/rangtabelle.php)
+
+
 
 ## Wunschliste
 ### Rundschreiben Archiv erstellen
