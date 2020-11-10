@@ -4,7 +4,21 @@
 
 Dies ist der Code der Webseite [einrad.hockey](https://einrad.hockey) der Deutschen Einradhockeyliga.
 
-Du hast Lust mitzuwirken? Melde dich bei technik@einrad.hockey!
+Du hast Lust mitzuwirken? Melde dich bei ansgar@einrad.hockey!
+
+## Was kann einrad.hockey?
+
+* Einstellen von Turnieren
+* Automatische Erstellung von Spielplänen und Turnierreports
+* Anmeldung von Teams zu Turnieren
+* Turnierergebnisse und Ligatabellen
+* Teamdatenverwaltung
+* Teamkaderverwaltung
+* Kontaktcenter für die Teams untereinander
+* Einstellen von Neuigkeiten mit sicheren Dateianhängen
+* Google Maps Karte mit allen Ligateams
+* MailBot zum versenden von automatischen E-Mails
+* LigaBot für die Phasenübergänge der Turniere und zum Losen von Spielen-Listen
 
 ## Dokumente
 
