@@ -8,9 +8,9 @@ Du hast Lust mitzuwirken? Melde dich bei ansgar@einrad.hockey!
 
 ## Was kann einrad.hockey?
 
-* Einstellen von Turnieren
-* Automatische Erstellung von Spielplänen und Turnierreports
+* Einstellen von Turnieren 
 * Anmeldung von Teams zu Turnieren
+* Automatische Erstellung von Spielplänen und Turnierreports
 * Turnierergebnisse und Ligatabellen
 * Teamdatenverwaltung
 * Teamkaderverwaltung
@@ -19,6 +19,7 @@ Du hast Lust mitzuwirken? Melde dich bei ansgar@einrad.hockey!
 * Google Maps Karte mit allen Ligateams
 * MailBot zum versenden von automatischen E-Mails
 * LigaBot für die Phasenübergänge der Turniere und zum Losen von Spielen-Listen
+* und vieles mehr!
 
 ## Dokumente
 
