@@ -6,4 +6,4 @@ Dies ist der Code der Webseite [einrad.hockey](https://einrad.hockey) der Deutsc
 
 Du hast Lust mitzuwirken? Melde dich bei ansgar@einrad.hockey!
 
-Mehr Infos im README.md
+## **Mehr Infos im README.md**
